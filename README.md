@@ -112,3 +112,7 @@ examples/           예시 6종 PDF + 쇼케이스
 ## 라이선스
 
 코드·문서: MIT. 동봉 폰트: 각 폰트의 OFL 1.1 ([고지](assets/fonts/LICENSES.md)). 예시 PDF 6종은 스킬 데모 산출물입니다.
+
+---
+
+**다른 스킬 보기**: 홍작가가 배포한 스킬 전체 목록은 [github.com/methylo](https://github.com/methylo)에 있습니다.
